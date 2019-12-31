@@ -36,7 +36,7 @@
 | `updated_at` | datetime      | not null |
 * `user_id` references `users`
 * `crypto_id` references `cryptos`
-* index on `[:user_id, :crypto_id]`, unique: true
+* index on `[:user_id, :crypto_id], unique: true`
 
 ## `watchlist_joins`
 | column        | data type           | details  |
@@ -48,7 +48,7 @@
 | `updated_at` | datetime      | not null |
 * `user_id` references `users`
 * `watchlist_id` references `watchlists`
-* index on `[:user_id, :watchlist_id]`, unique: true
+* index on `[:user_id, :watchlist_id], unique: true`
 
 ## `watchlists`
 | column        | data type           | details  |
