@@ -38,7 +38,7 @@
 * `crypto_id` references `cryptos`
 * index on `[:user_id, :crypto_id], unique: true`
 
-## `watchlist_joins`
+## `watchlist_membership`
 | column        | data type           | details  |
 | ------------- |:-------------:| ----- |
 | `id` | integer       | not null, primary key |
