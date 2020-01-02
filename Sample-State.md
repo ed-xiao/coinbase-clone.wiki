@@ -50,7 +50,7 @@
         units: 20.48
       }
     },
-    watchlist_joins: {
+    watchlist_membership: {
       1: {
         userId: 1,
         watchlistIds: [5,9]
