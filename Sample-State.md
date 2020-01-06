@@ -50,13 +50,13 @@
         units: 20.48
       }
     },
-    watchlist_membership: {
+    watchlistMembership: {
       1: {
         userId: 1,
         watchlistIds: [5,9]
       }
     },
-    watchlist_lists: {
+    watchlistLists: {
       5: {
         watchlistId: 5,
         cryptoIds: [1,2,3]
