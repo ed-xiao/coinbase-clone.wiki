@@ -7,9 +7,9 @@ Components are organized as follows:
 
 The following routes, defined in `App`, will render components between `NavBar` and `Footer` in main.
 *  `/` (unauthenticated)
-  * splash
+   * splash
 *  `/` (authenticated)
-  * `MainChart`
+   * `MainChart`
 * `/login`
   * `SessionForm`
 * `/signup`
