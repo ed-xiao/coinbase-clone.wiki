@@ -50,6 +50,15 @@
         units: 20.48
       }
     },
+    transactions: {
+      1: {
+        userId: 1,
+        cryptoId: 1,
+        units: 5.5,
+        price: 191.39,
+        transactionType: 'buy'
+      }
+    },
     watchlistMembership: {
       1: {
         userId: 1,
