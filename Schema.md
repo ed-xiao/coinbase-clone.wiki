@@ -21,7 +21,6 @@
 | `id` | integer       | not null, primary key |
 | `symbol` | string        | not null, unique |
 | `name` | string      | not null, unique |
-| `price` | float      |  |
 | `created_at` | datetime      | not null |
 | `updated_at` | datetime      | not null |
 
