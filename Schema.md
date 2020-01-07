@@ -43,7 +43,7 @@
 | ------------- |:-------------:| ----- |
 | `id` | integer       | not null, primary key |
 | `user_id` | integer        | not null, indexed, foreign key |
-| `crypto_id` | integer        | not null, indexed, foreign key |
+| `crypto_id` | integer        | not null, foreign key |
 | `units` | float        | not null |
 | `price` | float        | not null |
 | `transaction_type` | string        | not null |
