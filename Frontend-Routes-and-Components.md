@@ -11,6 +11,8 @@ The following routes, defined in `App`, will render components between `NavBar` 
 
 *  `/` (authenticated)
    * `MainChart`
+   * `WatchList`
+   * `TransactionHistory`
 
 * `/login`
   * `SessionForm`
