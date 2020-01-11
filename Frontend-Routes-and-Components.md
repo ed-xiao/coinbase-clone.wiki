@@ -20,5 +20,5 @@ The following routes, defined in `App`, will render components between `NavBar` 
 * `/signup`
   * `SessionForm`
 
-* `/cryptos/:symbol`
+* `/cryptos/:cryptoId`
   * `CryptoShow`
