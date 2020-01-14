@@ -18,7 +18,6 @@ Coinbase clone is a cryptocurrency exchange application that allows users to buy
 ### 5. Ownership/Watchlist - CRUD
 * Logged in users can buy/sell cryptocurrencies
 * Logged in users can add/remove cryptocurrencies from their watchlist
-* Logged in users can watch other public watchlists
 
 ### 6. Asset/Crypto Search
 * Users can search for cryptocurrencies through text to find price information
